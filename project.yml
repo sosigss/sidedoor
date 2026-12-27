@@ -1,0 +1,31 @@
+name: Sidedoor
+options:
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  Sidedoor:
+    type: application
+    platform: iOS
+    sources:
+      - Sources
+      - path: Resources
+        excludes: ["*.ps1"]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.sidedoor.personal
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    info:
+      path: Generated/Info.plist
+      properties:
+        CFBundleDisplayName: Sidedoor
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        NSCameraUsageDescription: Lets you take a photo or video to send in a message.
+        NSMicrophoneUsageDescription: Lets you record sound for a voice message or video.
+        NSPhotoLibraryAddUsageDescription: Lets you save photos from a page.
